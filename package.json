@@ -25,27 +25,25 @@
     "commit-message-rules"
   ],
   "scripts": {
-    "lint": "eslint . --ignore-path .gitignore",
-    "test": "jest --verbose --coverage",
-    "test-watch": "jest --verbose --watch --coverage",
-    "prepare": "is-ci || husky install",
+    "lint": "oxlint .",
+    "test": "vitest run --coverage",
+    "test-watch": "vitest --coverage",
+    "prepare": "is-ci || husky",
     "prepublishOnly": "is-ci || npm run test"
   },
   "peerDependencies": {
     "@commitlint/cli": ">=13.0.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^17.6.6",
-    "@commitlint/lint": "^17.6.6",
-    "@jest/globals": "^29.5.0",
-    "eslint": "^8.44.0",
-    "eslint-config-pegasus": "^3.5.0",
-    "eslint-plugin-jest": "^27.2.2",
-    "husky": "^8.0.3",
-    "is-ci": "^3.0.1",
-    "jest": "^29.5.0",
-    "lint-staged": "^13.2.3",
-    "prettier": "^2.8.8",
-    "publint": "^0.1.15"
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/lint": "^21.3.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "husky": "^9.1.7",
+    "is-ci": "^4.1.0",
+    "lint-staged": "^17.7.1",
+    "oxlint": "^1.99.0",
+    "prettier": "^3.10.3",
+    "publint": "^0.3.25",
+    "vitest": "^5.1.2"
   }
 }

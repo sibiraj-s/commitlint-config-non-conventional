@@ -1,0 +1,4 @@
+{
+  "plugins": ["unicorn", "oxc", "import", "node", "promise", "vitest"],
+  "ignorePatterns": ["coverage/"]
+}

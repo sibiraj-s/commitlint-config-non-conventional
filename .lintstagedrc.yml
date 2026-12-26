@@ -1,2 +1,2 @@
-'*.js': eslint --fix
+'*.js': oxlint --fix
 '*.{md,yml}': prettier --write
